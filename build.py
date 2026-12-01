@@ -36,7 +36,7 @@ T = {
  '나만의 조선 고을': ('your own Joseon town', '属于你的朝鲜城镇', '自分だけの朝鮮の町'),
  '프레스킷': ('Press Kit', '媒体资料', 'プレスキット'),
  '기사, 영상, 방송에 자유롭게 쓰셔도 돼요.': ('Free to use in articles, videos and streams.', '可自由用于报道、视频和直播。', '記事・動画・配信にご自由にお使いください。'),
- '전체 내려받기 · ZIP 15MB': ('Download all · ZIP 15MB', '全部下载 · ZIP 15MB', 'まとめてダウンロード · ZIP 15MB'),
+ '전체 내려받기 · ZIP 44MB': ('Download all · ZIP 44MB', '全部下载 · ZIP 44MB', 'まとめてダウンロード · ZIP 44MB'),
  '게임 정보': ('Fact sheet', '游戏信息', 'ゲーム情報'),
  '게임': ('Game', '游戏', 'ゲーム'),
  '조선 타이쿤 (Joseon Tycoon)': ('Joseon Tycoon (조선 타이쿤)', '朝鲜大亨 (Joseon Tycoon)', '朝鮮タイクーン (Joseon Tycoon)'),
@@ -66,6 +66,17 @@ T = {
  'MP4 내려받기 · 14MB': ('Download MP4 · 14MB', '下载 MP4 · 14MB', 'MP4をダウンロード · 14MB'),
  '연락 · 키 요청': ('Contact · key requests', '联系 · 申请激活码', 'お問い合わせ · キーのご依頼'),
  '리뷰용 키나 인터뷰는 이메일로 편하게 연락 주세요.': ('For review keys or interviews, just drop us an email.', '如需评测激活码或采访，欢迎发邮件联系我们。', 'レビュー用キーや取材のご依頼は、メールでお気軽にどうぞ。'),
+ '눈과 벚꽃 속 석탑과 기와 고을': ('Pagodas and tiled houses amid snow and blossoms', '雪与樱花中的石塔与瓦房城镇', '雪と桜の中の石塔と瓦屋根の町'),
+ '단풍 든 궁궐과 석탑': ('A palace and pagoda in autumn colors', '秋色中的宫殿与石塔', '紅葉の宮殿と石塔'),
+ '일꾼이 오가는 기와 마을 골목': ('Workers bustling through tiled-roof lanes', '工人往来的瓦房小巷', '職人が行き交う瓦屋根の路地'),
+ '밤의 고을과 석탑': ('The town and pagoda at night', '夜色中的城镇与石塔', '夜の町と石塔'),
+ '나루에 닿은 행상선과 논밭': ('A trading boat at the ferry dock beside the fields', '停靠渡口的商船与田地', '渡し場に着いた行商船と田畑'),
+ '눈 덮인 강변 초가 마을': ('A snowy riverside thatched village', '白雪覆盖的河畔茅草村', '雪に覆われた川辺の藁葺き村'),
+ '벚꽃 핀 근정전 앞': ('The throne hall in cherry blossom season', '樱花盛开的勤政殿前', '桜咲く勤政殿の前'),
+ '해 질 녘 불 밝힌 궁궐': ('The palace lit up at dusk', '灯火初上的宫殿', '灯りのともる宮殿'),
+ '제련소 창을 연 초반 고을': ('An early town with the smelter window open', '打开冶炼所窗口的早期城镇', '製錬所の画面を開いた序盤の町'),
+ '숲속에 첫 길을 낸 마을': ('A first road cut through the forest', '在森林中开辟第一条路的村落', '森に最初の道を通した村'),
+ '강가에 자리 잡은 첫 고을': ('A young town settling on the riverbank', '在河畔扎根的第一座城镇', '川辺に根付いた最初の町'),
  '배급사': ('Publisher', '发行商', 'パブリッシャー'),
  '디스코드에서 연락하기': ('Contact us on Discord', '在 Discord 联系我们', 'Discordで連絡する'),
  '조선시대': ('JoseonEra', '朝鲜时代', '朝鮮時代'),
@@ -152,7 +163,8 @@ YT = {'ko': 'fZUs3HcpLVk', 'en': 'fZUs3HcpLVk', 'zh': 'fZUs3HcpLVk', 'ja': 'fZUs
 
 PRESS_BODY = open('src/press-body.html', encoding='utf-8').read()
 PRESS_TITLE = {'ko': '프레스킷 · 조선 타이쿤', 'en': 'Press Kit · Joseon Tycoon', 'zh': '媒体资料 · 朝鲜大亨', 'ja': 'プレスキット · 朝鮮タイクーン'}
-SHOT_ALTS = ['등불이 켜진 밤의 고을과 석탑', '눈과 벚꽃이 함께 내린 고을', '나루에 행상선이 닿은 강가 고을', '눈 덮인 혹한기의 강가 고을', '눈 속의 근정전과 벚꽃 연못', '제련소 창과 생산 줄이 이어진 고을', '길을 따라 늘어선 첫 초가들', '강가에 교역소를 연 무역 고을']
+SHOT_ALTS = ["눈과 벚꽃 속 석탑과 기와 고을", "단풍 든 궁궐과 석탑", "일꾼이 오가는 기와 마을 골목", "밤의 고을과 석탑", "나루에 닿은 행상선과 논밭", "눈 덮인 강변 초가 마을", "벚꽃 핀 근정전 앞", "해 질 녘 불 밝힌 궁궐", "제련소 창을 연 초반 고을", "숲속에 첫 길을 낸 마을", "강가에 자리 잡은 첫 고을"]
+SHOT_SIZES = [[1920, 1080], [1888, 1062], [1632, 918], [1920, 1080], [1920, 1080], [2559, 1439], [2559, 1439], [960, 540], [2559, 1439], [1600, 1049], [1600, 900]]
 
 def press_page():
     s = SRC
@@ -162,7 +174,7 @@ def press_page():
         hdr = hdr.replace('href="' + a + '"', 'href="{{HOME}}' + a + '"')
     hdr = hdr.replace('href="#top"', 'href="{{HOME}}"')
     foot = s[s.index('<footer class="wrap">'):s.index('</footer>') + len('</footer>')]
-    shots = ''.join(f'<a class="p-item" href="assets/press/screenshots/screenshot-{i}.jpg" download><span class="p-pic"><img src="assets/s/shot{i}-960.webp" alt="{SHOT_ALTS[i-1]}" loading="lazy"></span><span class="p-cap">{i} · JPG 1920×1080</span></a>\n' for i in range(1, 9))
+    shots = ''.join(f'<a class="p-item" href="assets/press/screenshots/screenshot-{i}.png" download><span class="p-pic"><img src="assets/press/thumbs/shot{i}-960.webp" alt="{SHOT_ALTS[i-1]}" loading="lazy"></span><span class="p-cap">{i} · PNG {SHOT_SIZES[i-1][0]}×{SHOT_SIZES[i-1][1]}</span></a>\n' for i in range(1, len(SHOT_ALTS) + 1))
     body = PRESS_BODY.replace('{{SHOTS}}', shots)
     js = ("<script>(function(){var hdr=document.getElementById('hdr');function f(){hdr.classList.toggle('solid',window.scrollY>40);}addEventListener('scroll',f,{passive:true});f();"
           "var lg=document.querySelector('.lang');if(lg){lg.querySelectorAll('.lang-m a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('jt-lang',a.dataset.l);}catch(e){}});});"
