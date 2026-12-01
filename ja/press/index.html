@@ -331,7 +331,7 @@ html,body{overflow-x:clip}
   .cta{padding:84px 0 110px}.cta h2{padding-right:76px}
   .stamp{right:0;top:-6px;width:64px;height:64px;font-size:15px}
   .cta .btns{width:100%;flex-direction:column}.cta .btns .btn{justify-content:center}
-  footer{flex-direction:column;padding-bottom:96px}
+  footer,footer.wrap{flex-direction:column;align-items:flex-start;padding-bottom:96px}
   /* 아래 고정 찜 띠 */
   .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;gap:8px;
     transform:translateY(140%);transition:transform .45s var(--ease)}
@@ -342,7 +342,12 @@ html,body{overflow-x:clip}
 
 /* 프레스킷 */
 .f-press{color:var(--muted)}
-.f-studio{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.f-studio{display:flex;flex-direction:column;gap:8px;color:inherit;text-decoration:none}
+.f-studio small{font-size:12px;letter-spacing:.12em}
+.f-studio img{height:38px;width:auto;display:block}
+footer.wrap{align-items:flex-end;border-top:1px solid rgba(43,36,30,.15);padding-top:40px}
+.f-c{flex-basis:100%;font-size:13px}
+@media (max-width:760px){footer.wrap{align-items:flex-start}}
 .f-r{display:flex;flex-wrap:wrap;gap:8px 20px}
 .press{padding-top:96px}
 .p-hero{padding-top:64px;padding-bottom:40px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
@@ -504,8 +509,9 @@ html,body{overflow-x:clip}
 </main>
 
 <footer class="wrap">
-<span>© 2026 朝鮮タイクーン (Joseon Tycoon) · 開発： <a class="f-studio" href="https://mudbrickstudio.com">Mudbrick Studio</a></span>
+<a class="f-studio" href="https://mudbrickstudio.com"><small>開発・販売</small><img src="../../assets/mudbrick-logo.png" alt="Mudbrick Studio" width="163" height="38"></a>
 <span class="f-r"><a class="f-press" href="mailto:contact@mudbrickstudio.com">contact@mudbrickstudio.com</a><a class="f-press" href="./">プレスキット</a></span>
+<span class="f-c">© 2026 Mudbrick Studio · 朝鮮タイクーン (Joseon Tycoon)</span>
 
 </footer>
 <script>(function(){var hdr=document.getElementById('hdr');function f(){hdr.classList.toggle('solid',window.scrollY>40);}addEventListener('scroll',f,{passive:true});f();var lg=document.querySelector('.lang');if(lg){lg.querySelectorAll('.lang-m a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('jt-lang',a.dataset.l);}catch(e){}});});document.addEventListener('click',function(e){if(lg.open&&!lg.contains(e.target))lg.open=false;});}var yt=document.getElementById('yt'),play=document.getElementById('play');if(yt&&play)play.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+yt.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=play.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;yt.appendChild(f);play.classList.add('gone');});})();</script>

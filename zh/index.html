@@ -331,7 +331,7 @@ html,body{overflow-x:clip}
   .cta{padding:84px 0 110px}.cta h2{padding-right:76px}
   .stamp{right:0;top:-6px;width:64px;height:64px;font-size:15px}
   .cta .btns{width:100%;flex-direction:column}.cta .btns .btn{justify-content:center}
-  footer{flex-direction:column;padding-bottom:96px}
+  footer,footer.wrap{flex-direction:column;align-items:flex-start;padding-bottom:96px}
   /* 아래 고정 찜 띠 */
   .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;gap:8px;
     transform:translateY(140%);transition:transform .45s var(--ease)}
@@ -342,7 +342,12 @@ html,body{overflow-x:clip}
 
 /* 프레스킷 */
 .f-press{color:var(--muted)}
-.f-studio{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.f-studio{display:flex;flex-direction:column;gap:8px;color:inherit;text-decoration:none}
+.f-studio small{font-size:12px;letter-spacing:.12em}
+.f-studio img{height:38px;width:auto;display:block}
+footer.wrap{align-items:flex-end;border-top:1px solid rgba(43,36,30,.15);padding-top:40px}
+.f-c{flex-basis:100%;font-size:13px}
+@media (max-width:760px){footer.wrap{align-items:flex-start}}
 .f-r{display:flex;flex-wrap:wrap;gap:8px 20px}
 .press{padding-top:96px}
 .p-hero{padding-top:64px;padding-bottom:40px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
@@ -522,8 +527,9 @@ html,body{overflow-x:clip}
 <div class="mbar" id="mbar"><a class="btn btn-seal" href="https://store.steampowered.com/app/5386760">在 Steam 加入愿望单</a><a class="i" href="https://discord.gg/mkxcfEFjTH" aria-label="Discord"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></a></div>
 
 <footer class="wrap">
-<span>© 2026 朝鲜大亨 (Joseon Tycoon) · 开发： <a class="f-studio" href="https://mudbrickstudio.com">Mudbrick Studio</a></span>
+<a class="f-studio" href="https://mudbrickstudio.com"><small>开发 · 发行</small><img src="../assets/mudbrick-logo.png" alt="Mudbrick Studio" width="163" height="38"></a>
 <span class="f-r"><a class="f-press" href="mailto:contact@mudbrickstudio.com">contact@mudbrickstudio.com</a><a class="f-press" href="press/">媒体资料</a></span>
+<span class="f-c">© 2026 Mudbrick Studio · 朝鲜大亨 (Joseon Tycoon)</span>
 
 </footer>
 
